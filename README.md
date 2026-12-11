@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Gaming Sajid
 
-<!--
-**gamingsajid/gamingsajid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 PUBG Mobile content creator from Bangladesh
+🤖 Building AI-powered video editing & automation workflows
+🎬 Short-form gaming content across TikTok, Facebook & YouTube
 
-Here are some ideas to get you started:
+## 📺 Find me
+- YouTube: https://www.youtube.com/@gamingsajidytff
+- Facebook: https://www.facebook.com/gamingxsajid
+- TikTok: https://www.tiktok.com/@gaming_sajid_yt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I work with
+- AI video generation & editing pipelines
+- Claude Code / Antigravity automation
+- ffmpeg, Remotion, Python
+
+📩 Business: info.gamingsajid@gmail.com
